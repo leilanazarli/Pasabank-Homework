@@ -10,13 +10,14 @@ public class Twelve {
         int num1=number%100;
         int num3=number%400;
         
-        if(num==0 && num1!=0){
+        if(num==0 && num1!=0 ){
             System.out.println("this is leap year" );
         }else if(num3==0){
          System.out.println("this is leap year");
         }
         else{
          System.out.println("this is not leap year");
+         
         }
     }
 }
