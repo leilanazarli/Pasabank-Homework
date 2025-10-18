@@ -1,4 +1,4 @@
-package w02s02_hometask.secondTask;
+package w02s02_hometask.invoice;
 
 public class InvoiceTest {
     public static void main(String[] args) {
